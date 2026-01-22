@@ -30,3 +30,5 @@ Thumbs.db
 
 /test/ctrf
 /test/junit
+
+/generated/prisma
